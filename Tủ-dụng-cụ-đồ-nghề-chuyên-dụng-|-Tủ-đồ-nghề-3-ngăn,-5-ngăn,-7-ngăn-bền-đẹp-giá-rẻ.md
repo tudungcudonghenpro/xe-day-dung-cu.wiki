@@ -55,6 +55,7 @@ Thông số kỹ thuật:
 * Móc tủ thiết kế dạng bản lề thể mở tiện lấy vật tư bên trong
 * Hai cánh có đột lỗ để treo dụng cụ
 * Tủ có 04 bánh xe chịu tải ( 2 xoay, 2 phanh)
+
 Kiểu tủ 5 ngăn 2 cánh rất được ưa chuộng bởi tiệm xe máy chuyên nghiệp, Nhất là trong các Head Honda và giả Head Honda. Tủ được thiết kế để phục vụ công việc có tần suất hoạt động liên tục. Chỉ một thao tác mở cửa, là toàn bộ đồ nghề được bày ra để người thợ lựa chọn.
 
 ![tủ đựng đồ nghề 5 ngăn kéo](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9oQPE4a7XTdeFFoejzGa-JokiLyarJDW5FJ15d6Y2kB4NNlclB7kDTzbKiG2Q1u-_jx1fmgg0-iv0NH77tMNKHlM_njpPWu8BPtOFg_ttlMCZjVD-s_saTYbLyhFapM15CZosbJ58vcn5bYiAFAQWFCLqwPkdrtWIluMIsGFVO5pI4c5no0JOOEcW/s16000/tu-dung-do-nghe-5-ngan-keo.jpg)
